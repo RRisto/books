@@ -1,6 +1,6 @@
 # Books Read in 2026
 
-**Total: 65 books**
+**Total: 66 books**
 
 ### Incorruptible: Why Good Companies Go Bad and How Great Companies Stay Great
 **Author:** Eric Ries  
@@ -1096,6 +1096,29 @@ A comprehensive and hands-on introduction to the core concepts, methods, and app
 
 
 The book first describes the nature and rationale of agent-based modeling, then presents the methodology for designing and building ABMs, and finally discusses how to utilize ABMs to answer complex questions. Features in each chapter include step-by-step guides to developing models in the main text; text boxes with additional information and concepts; end-of-chapter explorations; and references and lists of relevant reading. There is also an accompanying website with all the models and code.
+
+---
+
+### Modeling Social Behavior: Mathematical and Agent-Based Models of Social Dynamics and Cultural Evolution
+**Author:** Paul E Smaldino  
+**Published:** 2023  
+**Finished:** 2026-11  
+**Rating:** ⭐⭐⭐⭐⭐  
+**Pages:** 360  
+
+![[covers/Modeling Social Behavior Mathematical and Agent-Based Models of Social Dynamics and Cultural Evolution.jpg|150]]  
+
+A comprehensive introduction to mathematical and agent-based modeling of social behavior
+
+
+
+This book provides a unified, theory-driven introduction to key mathematical and agent-based models of social dynamics and cultural evolution, teaching readers how to build their own models, analyze them, and integrate them with empirical research programs. It covers a variety of modeling topics, each exemplified by one or more archetypal models, and helps readers to develop strong theoretical foundations for understanding social behavior. Modeling Social Behavior equips social, behavioral, and cognitive scientists with an essential tool kit for thinking about and studying complex social systems using mathematical and computational models.
+
+
+
+
+
+Combines both mathematical and agent-based modeling of social behaviorIntegrates cognitive science, social science, and cultural evolutionCovers topics such as the philosophy of modeling, collective movement, segregation, contagion, polarization, the evolution of cooperation, the emergence of norms, networks, and the scientific processDiscusses more advanced topics, including how to use models to build a more robust empirical research programAn ideal introductory textbook for graduate students or advanced undergraduatesAn invaluable resource for practitioners
 
 ---
 
