@@ -1,6 +1,6 @@
 # Books Read in 2026
 
-**Total: 66 books**
+**Total: 67 books**
 
 ### Incorruptible: Why Good Companies Go Bad and How Great Companies Stay Great
 **Author:** Eric Ries  
@@ -1195,6 +1195,25 @@ What kind of trouble lies ahead? How can we successfully transition towards a su
 ![[covers/Ökosemiootika Märgiuuringud ja ökoloogiline muutus.jpg|150]]  
 
 Raamat esitab sissejuhatuse ökosemiootikasse ja näitab selle asjakohasust tänapäeva ebastabiilsete kultuuri ja looduse suhete uurimisel. Ökosemiootikat võib defineerida kui nende märgiprotsesside uurimist, millest ökoloogilised nähtused sõltuvad. Mõtisklusi esitatakse teoses kolmes etapis, ammutades inspiratsiooni nii humanitaarteadustest kui ka bioloogiast. Esimeses peatükis selgitatakse märkide vahendatud suhete mitmekesisust, ulatust ja mõju looduskeskkonnas, alates üksikindiviidi tasandist kuni ökosüsteemi funktsioneerimiseni. Teises peatükis näidatakse eri viise, kuidas eelkeelelised semiootilised suhted on osa kultuurist ning osutatakse kahjulikele keskkonnamõjudele, mille toovad kaasa enesesse sulgunud ja pelgalt sümbolipõhised märgisüsteemid. Kolmandas peatükis selgub, kuidas mudelitele ja modelleerimisele keskenduv ökosemiootiline analüüs suudab efektiivselt kaardistada tekstide ja looduskeskkonna suhteid või tuua esile nende puudumise ning kuidas saab seda lähenemist loominguliselt kasutada, et panna alus keskkonnasõbralikele kultuurivormidele ja -praktikatele. Käesolev teos on ökosemiootika esimene raamatu mahus tutvustus eesti keeles.
+
+---
+
+### Think Like a Mathematician: Simple Tools for Complex Everyday Problems
+**Author:** Junaid Mubeen  
+**Published:** 2025  
+**Finished:** 2026-12  
+**Rating:** ⭐⭐⭐⭐⭐  
+**Pages:** 352  
+
+![[covers/Think Like a Mathematician Simple Tools for Complex Everyday Problems.jpg|150]]  
+
+'Maths needs more demystifiers, and Junaid Mubeen is here to lift back the veil' Eugenia Cheng, author of The Art of Logic
+
+
+
+To many of us, so-called 'pure mathematics is downright baffling. The first question in classrooms is when will I use this? Yet, when you start to think like a mathematician, modern life can suddenly make a lot more sense.
+
+In Think Like a Mathematician, Junaid Mubeen shows how using abstract mathematical concepts as thinking tools can enrich our everyday lives - from prime numbers to fractals and the aspects of calculus. Whether you're a mathematician or a self-proclaimed mathophobe, you'll find all of these ideas easy to grasp and rewarding to understand - some may even reshape the way you see the world.
 
 ---
 
