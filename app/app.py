@@ -1,3 +1,4 @@
+from shelf import shelf_page
 import os
 from pathlib import Path
 from datetime import datetime
@@ -15,17 +16,6 @@ app, rt = fast_app(pico=True)
 app.mount("/covers", StaticFiles(directory="covers"), name="covers")
 app.mount("/views", StaticFiles(directory="Views"), name="views")
 
-
-@rt("/")
-def get():
-    return Titled("Book Manager",
-                  Div(
-                      H2("What would you like to do?"),
-                      Div(A("Add New Book", href="/add", role="button"), style="margin-bottom:10px;"),
-                      Div(A("View/Edit Books", href="/books", role="button"), style="margin-bottom:10px;"),
-                      Div(A("View stats", href="/stats", role="button"), style="margin-bottom:10px;"),
-                  )
-                  )
 
 @rt("/add")
 def get():
@@ -133,113 +123,15 @@ def post(title: str, author: str, isbn13: str, year_published: int,
 
     return f"Book '{title}' saved! Stats updated!"
 
+@rt("/")
+def get():
+    return RedirectResponse("/books")
+
+
 @rt("/books")
-def get(page: int = 1, search: str = "", sort: str = "title", order: str = "asc"):
-    # Read all books from Library
-    books = []
-    for md_file in Path(LIBRARY_FOLDER).glob('*.md'):
-        content = md_file.read_text(encoding='utf-8')
+def get():
+    return shelf_page(Path(LIBRARY_FOLDER), Path(COVERS_FOLDER))
 
-        # Extract title and author from frontmatter
-        if content.startswith('---'):
-            frontmatter_end = content.find('---', 3)
-            frontmatter = content[3:frontmatter_end]
-
-            title = author = month_finished = cover = ""
-            year_published = 0
-            for line in frontmatter.split('\n'):
-                if line.startswith('title:'):
-                    title = line.split('title:')[1].strip().strip('"')
-                elif line.startswith('author:'):
-                    author = line.split('author:')[1].strip().strip('"')
-                elif line.startswith('month_finished:'):
-                    month_finished = line.split('month_finished:')[1].strip().strip('"')
-                elif line.startswith('year_published:'):
-                    val = line.split('year_published:')[1].strip()
-                    if val and val != 'nan':
-                        year_published = int(float(val))
-                elif line.startswith('cover:'):
-                    cover = line.split('cover:')[1].strip().strip('"').replace("Books/covers/", "covers/")
-
-            # Filter by search term
-            if search == "" or search.lower() in title.lower() or search.lower() in author.lower():
-                books.append({
-                    'title': title,
-                    'author': author,
-                    'filename': md_file.stem,
-                    'month_finished': month_finished,
-                    'year_published': year_published,
-                    'cover': cover
-                })
-
-    # Determine reverse flag
-    reverse = (order == "desc")
-
-    # Sort based on selection
-    if sort == "month_finished":
-        books.sort(key=lambda x: x['month_finished'], reverse=reverse)
-    elif sort == "year_published":
-        books.sort(key=lambda x: x['year_published'], reverse=reverse)
-    elif sort == "author":
-        books.sort(key=lambda x: x['author'], reverse=reverse)
-    else:  # title
-        books.sort(key=lambda x: x['title'], reverse=reverse)
-
-    # Pagination
-    per_page = 50
-    total_pages = (len(books) + per_page - 1) // per_page
-    start = (page - 1) * per_page
-    end = start + per_page
-    books_page = books[start:end]
-
-    # Update the book_list to show thumbnails:
-    book_list = Ul(*[
-        Li(
-            Div(
-                Img(src=f"/{b['cover']}", style="width:50px;height:75px;margin-right:10px;float:left;") if b.get(
-                    'cover') and Path(b['cover']).exists() else "",
-                A(f"{b['title']} by {b['author']}", href=f"/edit/{b['filename']}"),
-                Br(),
-                Small(f"Published: {b['year_published']}" if b['year_published'] else ""),
-                Br(),
-                Small(f"Finished: {b['month_finished']}" if b['month_finished'] else ""),
-                style="overflow:auto;margin-bottom:15px;"
-            )
-        ) for b in books_page
-    ])
-
-    # Pagination controls
-    prev_link = A("← Previous",
-                  href=f"/books?page={page - 1}&search={search}&sort={sort}&order={order}") if page > 1 else ""
-    next_link = A("Next →",
-                  href=f"/books?page={page + 1}&search={search}&sort={sort}&order={order}") if page < total_pages else ""
-
-    # Search and sort form
-    search_form = Form(
-        Input(name="search", placeholder="Search by title or author", value=search),
-        Select(
-            Option("Title", value="title", selected=(sort == "title")),
-            Option("Author", value="author", selected=(sort == "author")),
-            Option("Month Finished", value="month_finished", selected=(sort == "month_finished")),
-            Option("Year Published", value="year_published", selected=(sort == "year_published")),
-            name="sort"
-        ),
-        Div(
-            Input(type="radio", name="order", value="asc", id="order_asc", checked=(order == "asc")),
-            Label("Ascending", for_="order_asc"),
-            Input(type="radio", name="order", value="desc", id="order_desc", checked=(order == "desc")),
-            Label("Descending", for_="order_desc")
-        ),
-        Button("Apply"),
-        method="get"
-    )
-
-    return Titled("All Books",
-                  A("← Back to Home", href="/"),
-                  search_form,
-                  H2(f"Showing {len(books_page)} of {len(books)} books (Page {page} of {total_pages})"),
-                  book_list,
-                  Div(prev_link, " ", next_link))
 
 @rt("/edit/{filename}")
 def get(filename: str):
@@ -448,4 +340,5 @@ def get(message: str = ""):
                   Img(src="/views/books_pages_per_year.png"))
 
 
-serve()
+if __name__ == "__main__":
+    serve()

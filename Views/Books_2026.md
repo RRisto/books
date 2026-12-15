@@ -1,6 +1,6 @@
 # Books Read in 2026
 
-**Total: 67 books**
+**Total: 68 books**
 
 ### Incorruptible: Why Good Companies Go Bad and How Great Companies Stay Great
 **Author:** Eric Ries  
@@ -1214,6 +1214,27 @@ Raamat esitab sissejuhatuse ökosemiootikasse ja näitab selle asjakohasust tän
 To many of us, so-called 'pure mathematics is downright baffling. The first question in classrooms is when will I use this? Yet, when you start to think like a mathematician, modern life can suddenly make a lot more sense.
 
 In Think Like a Mathematician, Junaid Mubeen shows how using abstract mathematical concepts as thinking tools can enrich our everyday lives - from prime numbers to fractals and the aspects of calculus. Whether you're a mathematician or a self-proclaimed mathophobe, you'll find all of these ideas easy to grasp and rewarding to understand - some may even reshape the way you see the world.
+
+---
+
+### Unequal: The Maths of When Things Do and Don’t Add Up
+**Author:** Eugenia Cheng  
+**Published:** 2025  
+**Finished:** 2026-12  
+**Rating:** ⭐⭐⭐⭐⭐  
+**Pages:** 392  
+
+![[covers/Unequal The Maths of When Things Do and Dont Add Up.jpg|150]]  
+
+When we see an equals sign, we usually see something clear problem on one side, solution on the other. We might need to shuffle some things around - balance the equation - to get there, but it's all pretty clear cut...isn't it?
+
+
+
+As it turns out, between those parallel lines lies something far more exciting than questions and answers. An equals sign is an invitation to a mathematical playground of choice and abstraction. By opening your mind to different mathematical choices and perspectives, you can unlock far greater insight than you could have dreamed.
+
+
+
+Eugenia Cheng explores the rich and rewarding interplay between sameness and difference, and offers us a new way to see the world based on the choices and interpretations we make. A glorious celebration of mathematics, Unequal will change the way you think - in maths, and in life.
 
 ---
 
