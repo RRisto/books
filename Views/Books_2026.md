@@ -1,6 +1,6 @@
 # Books Read in 2026
 
-**Total: 69 books**
+**Total: 70 books**
 
 ### Incorruptible: Why Good Companies Go Bad and How Great Companies Stay Great
 **Author:** Eric Ries  
@@ -1195,6 +1195,19 @@ What kind of trouble lies ahead? How can we successfully transition towards a su
 ![[covers/Ökosemiootika Märgiuuringud ja ökoloogiline muutus.jpg|150]]  
 
 Raamat esitab sissejuhatuse ökosemiootikasse ja näitab selle asjakohasust tänapäeva ebastabiilsete kultuuri ja looduse suhete uurimisel. Ökosemiootikat võib defineerida kui nende märgiprotsesside uurimist, millest ökoloogilised nähtused sõltuvad. Mõtisklusi esitatakse teoses kolmes etapis, ammutades inspiratsiooni nii humanitaarteadustest kui ka bioloogiast. Esimeses peatükis selgitatakse märkide vahendatud suhete mitmekesisust, ulatust ja mõju looduskeskkonnas, alates üksikindiviidi tasandist kuni ökosüsteemi funktsioneerimiseni. Teises peatükis näidatakse eri viise, kuidas eelkeelelised semiootilised suhted on osa kultuurist ning osutatakse kahjulikele keskkonnamõjudele, mille toovad kaasa enesesse sulgunud ja pelgalt sümbolipõhised märgisüsteemid. Kolmandas peatükis selgub, kuidas mudelitele ja modelleerimisele keskenduv ökosemiootiline analüüs suudab efektiivselt kaardistada tekstide ja looduskeskkonna suhteid või tuua esile nende puudumise ning kuidas saab seda lähenemist loominguliselt kasutada, et panna alus keskkonnasõbralikele kultuurivormidele ja -praktikatele. Käesolev teos on ökosemiootika esimene raamatu mahus tutvustus eesti keeles.
+
+---
+
+### Saatusest suurem. Ivo Lillioja – kaitseliitlane ja leiutaja Ristilt
+**Author:** Merike Jürjo  
+**Published:** 2026  
+**Finished:** 2026-12  
+**Rating:** ⭐⭐⭐⭐⭐  
+**Pages:** 104  
+
+![[covers/Saatusest suurem Ivo Lillioja  kaitseliitlane ja leiutaja Ristilt.jpeg|150]]  
+
+-
 
 ---
 
